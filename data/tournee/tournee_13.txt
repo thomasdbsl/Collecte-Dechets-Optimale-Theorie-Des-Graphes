@@ -1,0 +1,10 @@
+RueDuPort 331
+RueDeLaGare 2600
+RueVictorHugo 450
+BoulevardDesAllées 1020
+RueDuParc 600
+ImpasseDesFleurs 890
+RueDeLaPaix 2200
+RueDuStade 1470
+AvenueCentral 310
+RueDuPort 990

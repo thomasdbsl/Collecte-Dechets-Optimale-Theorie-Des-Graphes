@@ -1,0 +1,10 @@
+AvenueCentral 310
+AvenueCentral 455
+RueDeLaGare 120
+RueDeLaGare 2870
+RueDuParc 600
+RueDuStade 2990
+RueDuStade 1470
+CheminDesÉcoles 2220
+BoulevardDesAllées 980
+ImpasseDesFleurs 1350

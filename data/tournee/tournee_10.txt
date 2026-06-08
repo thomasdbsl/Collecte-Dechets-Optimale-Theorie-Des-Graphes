@@ -1,0 +1,10 @@
+RueVictorHugo 450
+CentreTri 12
+BoulevardDesAllées 1020
+CentreTri 12
+RueDeLaGare 2600
+CentreTri 12
+RueDuParc 600
+CentreTri 12
+RueDuStade 1470
+CentreTri 12

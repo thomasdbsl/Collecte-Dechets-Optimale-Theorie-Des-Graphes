@@ -1,0 +1,10 @@
+BoulevardDesAllées 4700
+ImpasseDesFleurs 260
+RueDeLaPaix 5000
+RueVictorHugo 1110
+BoulevardDesAllées 1780
+CentreTri 12
+RueDuPort 331
+CentreTri 12
+RueDeLaPaix 2200
+CentreTri 12

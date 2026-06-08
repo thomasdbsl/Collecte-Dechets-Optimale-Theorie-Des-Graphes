@@ -1,0 +1,10 @@
+RueDuParc 3100
+CentreTri 12
+BoulevardDesAllées 2100
+CentreTri 12
+ImpasseDesFleurs 1350
+CentreTri 12
+RueDeLaGare 3300
+CentreTri 12
+CentreTri 12
+CentreTri 12

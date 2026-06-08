@@ -1,0 +1,2 @@
+10; SommetA 1; SommetB 1; G
+15; SommetB 1; SommetC 1; G

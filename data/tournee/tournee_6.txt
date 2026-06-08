@@ -1,0 +1,10 @@
+BoulevardDesAllées 1020
+BoulevardDesAllées 1020
+BoulevardDesAllées 1780
+RueVictorHugo 1450
+RueDuParc 600
+RueVictorHugo 2020
+RueDuParc 600
+RueDeLaPaix 2200
+RueVictorHugo 450
+RueDuPort 990

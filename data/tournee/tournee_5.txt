@@ -1,0 +1,10 @@
+RueDuStade 1470
+CheminDesÉcoles 2220
+RueDeLaPaix 4100
+BoulevardDesAllées 980
+RueDeLaPaix 2200
+RueDuPort 331
+RueDeLaGare 2600
+BoulevardDesAllées 1020
+BoulevardDesAllées 1020
+RueVictorHugo 450

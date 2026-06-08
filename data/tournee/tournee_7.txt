@@ -1,0 +1,10 @@
+RueDuParc 3100
+RueDeLaGare 2600
+RueDeLaGare 2600
+RueVictorHugo 3330
+RueVictorHugo 1110
+RueVictorHugo 1110
+RueDuParc 780
+RueDeLaGare 3300
+BoulevardDesAllées 2100
+RueDuPort 1870

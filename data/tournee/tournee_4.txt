@@ -1,0 +1,10 @@
+RueDuPort 990
+BoulevardDesAllées 1780
+RueDeLaGare 2600
+CheminDesÉcoles 1230
+RueDuParc 600
+ImpasseDesFleurs 890
+RueVictorHugo 2020
+RueDeLaPaix 5000
+ImpasseDesFleurs 1350
+RueVictorHugo 3330

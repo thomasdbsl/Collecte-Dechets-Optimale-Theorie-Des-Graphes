@@ -1,0 +1,22 @@
+10
+A  Avignon
+B  LePontet
+C  Villeneuve
+D  LesAngles
+E  Morieres
+F  Sorgues
+G  Vedene
+H  Rognonas
+I  Chateaurenard
+J  Montfavet
+0 1 1 1 0 0 0 1 0 1
+1 0 0 0 0 1 1 0 0 0
+1 0 0 1 0 0 0 0 0 0
+1 0 1 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0 0 1
+0 1 0 0 0 0 1 0 0 0
+0 1 0 0 1 1 0 0 0 0
+1 0 0 1 0 0 0 0 1 0
+0 0 0 0 0 0 0 1 0 1
+1 0 0 0 1 0 0 0 1 0
+
